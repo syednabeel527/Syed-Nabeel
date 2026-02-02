@@ -5,7 +5,12 @@ Personal GitHub profile README showcasing my skills, projects, and learning jour
 
 🎓 Computer Science student  
 💻 Learning Web Development & DevOps fundamentals  
-🚀 Building projects and sharing my learning journey  
+🚀 Building projects and sharing my learning journey
+
+---
+📫 **Connect with me**
+- LinkedIn: https://www.linkedin.com/in/syed-nabeel-/
+
 
 ---
 
