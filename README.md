@@ -23,9 +23,7 @@ Personal GitHub profile README showcasing my skills, projects, and learning jour
 ---
 
 ## 📂 Featured Projects
-- 🚦 **CSS Traffic Light UI**  
-  👉 Live Demo: https://syednabeel527.github.io/Web_CSS3/practice.html  
-  👉 Repo: https://github.com/syednabeel527/Web_CSS3
+- 
 
 ---
 
